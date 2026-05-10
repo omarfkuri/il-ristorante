@@ -1,0 +1,209 @@
+main
+{
+	width: 100%;
+  scroll-snap-align: center;
+}
+
+section
+{
+	width: 100%;
+	padding-block: 5em;
+	position: relative;
+
+	> .section-title
+	{
+		text-align: center;
+		font: 3em var(--font-titl);
+		font-weight: bold;
+		border-bottom: 3px solid var(--color-prim);
+		width: min-content;
+		margin-inline: auto;
+		white-space: nowrap;
+	}
+
+	> .section-content
+	{
+		display: flex;
+		flex-direction: column;
+		gap: 2em;
+
+		&.horizontal
+		{
+			flex-direction: row;
+		}
+	}
+}
+
+#hero
+{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	
+	height: 90vh;
+
+	> .container
+	{
+		font-size: 4vw;
+		width: 70vw;
+
+		> .title
+		{
+			font-family: var(--font-titl);
+			color: var(--color-nav);
+			margin: 0;
+		}
+
+		> .desc
+		{
+			font-size: .8em;
+			color: var(--color-hero-alt);
+			margin: 0;
+		}
+	}
+}
+
+#about
+{
+	article
+	{
+		p
+		{
+			font: 1.7em var(--font-body);
+		}
+	}
+}
+
+#locations
+{
+	.list
+	{
+		display: flex;
+		justify-content: center;
+		align-items: start;
+
+		gap: 1em;
+
+		.restaurant
+		{
+			display: flex;
+			flex-direction: column;
+
+			width: 100%;
+			gap: 1em;
+			
+			.restaurant-image
+			{
+				width: 100%;
+				aspect-ratio: 1.5;
+
+				object-fit: cover;
+			}
+
+			.restaurant-info
+			{
+				display: flex;
+				flex-direction: column;
+				gap: .25em;
+
+				.restaurant-title
+				{
+					font-size: 1.5em;
+					margin: 0;
+				}
+
+				.restaurant-location
+				{
+					color: var(--color-alt);
+					margin: 0;
+				}
+			}
+		}
+	}
+}
+
+#contact
+{
+	.section-content
+	{
+		gap: 6em;
+	}
+
+	.list
+	{
+		display: flex;
+		justify-content: center;
+		align-items: start;
+
+		gap: 2em;
+
+		.contact-info
+		{
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: start;
+			
+			gap: 2em;
+
+			.contact-info-box
+			{
+				display: flex;
+				flex-direction: column;
+				align-items: start;
+
+				gap: .5em;
+
+				.contact-title
+				{
+					margin: 0;
+				}
+
+				.contact-desc
+				{
+					margin: 0;
+				}
+			}
+		}
+	}
+
+	.social-links
+	{
+		width: 100%;
+
+		display: flex;
+		justify-content: center;
+		align-items: center;
+
+		gap: 1em;
+
+		.social-link
+		{
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+
+			cursor: pointer;
+
+			gap: .25em;
+
+			.icon
+			{
+				width: 2em;
+				height: 2em;
+
+				.darkMode &
+				{
+					filter: invert(100%);
+				}
+			}
+
+			.icon-title
+			{
+				font-size: .5em;
+				color: var(--color-fore);
+			}
+		}
+	}
+}

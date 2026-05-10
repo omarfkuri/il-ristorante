@@ -1,0 +1,262 @@
+{
+	"title": "Il Ristorante",
+	"lang": "es",
+
+	"header": {
+
+		"nav": {
+			"about": "Nosotros",
+			"food": "Menú",
+			"wine": "Vinos",
+			"locations": "Sucursales",
+			"contact": "Contacto"
+		}
+	},
+
+	"hero": {
+		"title": "Il Ristorante",
+		"desc": "No encontrarás nada más"
+	},
+
+	"about": {
+		"title": "Nosotros",
+		"desc": "Hacemos la comida un manjar para los sentidos como nada antes. Nuestros platos agarrarán a tu lengua con recetas italianas reales y los ingredientes más frescos."
+	},
+
+	"menu": {
+		"title": "Menú",
+
+		"antipasti": {
+			"title": "Antipasti",
+
+			"entries": [
+				{
+					"title": "Bruschetta",
+					"tags": [
+						"vegano", "sin lácteos", "recomendado"
+					],
+					"image": "/image/hd/bruschetta.jpg",
+					"desc": "Pan tostado con jitomates"
+				},
+				{
+					"title": "Espárragos",
+					"tags": [
+						"vegano", "sin lácteos",
+						"nuevo"
+					],
+					"image": "/image/hd/asparagus.jpg",
+					"desc": "Espárragos con aceite de oliva"
+				},
+				{
+					"title": "Carpaccio",
+					"tags": [
+						"recomendado"
+					],
+					"image": "/image/hd/carpaccio.jpg",
+					"desc": "Carne cruda en rebanadas"
+				},
+				{
+					"title": "Alcachofa",
+					"tags": [
+						"vegano", "sin lácteos"
+					],
+					"image": "/image/hd/artichoke.jpeg",
+					"desc": "Asada con salsa de ajo"
+				}
+			]
+		},
+		"pasta": {
+			"title": "Pasta",
+
+			"entries": [
+				{
+					"title": "Pesto",
+					"tags": [
+						"vegano", "recomendado"
+					],
+					"image": "/image/hd/pasta-pesto.jpeg",
+					"desc": "Salsa de albahaca"
+				},
+				{
+					"title": "Pomodoro",
+					"tags": [
+						"vegano"
+					],
+					"image": "/image/hd/pasta-pomodoro.jpg",
+					"desc": "Salsa de tomate"
+				},
+				{
+					"title": "Alfredo",
+					"tags": [
+						"nuevo"
+					],
+					"image": "/image/hd/pasta-alfredo.jpeg",
+					"desc": "Salsa de crema con jamón"
+				},
+				{
+					"title": "Bolognese",
+					"tags": [
+						"recomendado",
+						"nuevo"
+					],
+					"image": "/image/hd/pasta-bolognese.jpg",
+					"desc": "Salsa de tomate con carne molida"
+				}
+			]
+		},
+		"pizza": {
+			"title": "Pizza",
+
+			"entries": [
+				{
+					"title": "Pepperoni",
+					"tags": [
+						"recomendado",
+						"nuevo"
+					],
+					"image": "/image/hd/pizza-pepperoni.jpg",
+					"desc": "Salsa de tomate con mozzarella y pepperoni"
+				},
+				{
+					"title": "Margherita",
+					"tags": [
+						"vegano"
+					],
+					"image": "/image/hd/pizza-margherita.jpg",
+					"desc": "Salsa de tomate con mozzarella"
+				},
+				{
+					"title": "Alcachofa",
+					"tags": [
+						"recomendado"
+					],
+					"image": "/image/hd/pizza-artichoke.jpg",
+					"desc": "Salsa de tomate con mozzarella y alcachofa"
+				},
+				{
+					"title": "Hawaiana",
+					"tags": [
+						"nuevo"
+					],
+					"image": "/image/hd/pizza-hawaian.jpg",
+					"desc": "Salsa de tomate con mozzarella, jamón y piña"
+				}
+			]
+		}
+	},
+
+	"wine": {
+		"title": "Vinos",
+		"national": {
+			"title": "Nacionales",
+			"entries": [
+				{
+					"title": "Monte Xanic Gran Ricardo",
+					"tags": ["tinto", "mexico", "premium", "recomendado"],
+					"image": "/image/hd/wine-1.jpeg",
+					"desc": "Mezcla insignia mexicana del Valle de Guadalupe con reconocimiento internacional"
+				},
+				{
+					"title": "Casa Madero 3V",
+					"tags": ["tinto", "mexico"],
+					"image": "/image/hd/wine-2.jpeg",
+					"desc": "Mezcla histórica mexicana de la bodega más antigua de América"
+				},
+				{
+					"title": "LA Cetto Petite Sirah",
+					"tags": ["tinto", "mexico"],
+					"image": "/image/hd/wine-3.jpeg",
+					"desc": "Vino popular del Valle de Guadalupe con notas de fruta oscura y especias"
+				},
+				{
+					"title": "Adobe Guadalupe Kerubiel",
+					"tags": ["tinto", "mexico", "recomendado"],
+					"image": "/image/hd/wine-4.jpeg",
+					"desc": "Elegante mezcla estilo Burdeos producida en cantidades limitadas"
+				}
+			]
+		},
+		"international": {
+			"title": "Internacionales",
+			"entries": [
+				{
+					"title": "Château Margaux",
+					"tags": ["tinto", "france", "premium", "recomendado"],
+					"image": "/image/hd/wine-4.jpeg",
+					"desc": "Vino icónico de Burdeos reconocido por su elegancia y complejidad"
+				},
+				{
+					"title": "Barolo DOCG",
+					"tags": ["tinto", "italy", "nebbiolo"],
+					"image": "/image/hd/wine-3.jpeg",
+					"desc": "Potente vino italiano con taninos firmes y gran potencial de añejamiento"
+				},
+				{
+					"title": "Rioja Reserva",
+					"tags": ["tinto", "spain"],
+					"image": "/image/hd/wine-2.jpeg",
+					"desc": "Vino clásico español añejado en barrica con equilibrio entre fruta y especias"
+				},
+				{
+					"title": "Napa Valley Cabernet Sauvignon",
+					"tags": ["tinto", "usa", "recomendado"],
+					"image": "/image/hd/wine-1.jpeg",
+					"desc": "Cabernet de cuerpo completo con fruta madura y estructura intensa"
+				}
+			]
+		}
+	},
+
+	"locations": {
+		"title": "Sucursales",
+
+		"entries": [
+			{
+				"title": "Ciudad de México",
+				"image": "/image/hd/restaurant-1.jpg",
+				"location": "Coyoacán 03050",
+				"email": "coyoacan@tgm.com",
+				"phone": "5599362728"
+			},
+			{
+				"title": "Londres",
+				"image": "/image/hd/restaurant-3.jpg",
+				"location": "Londres central 09393",
+				"email": "london@tgm.com",
+				"phone": "5599273800"
+			},
+			{
+				"title": "Ciudad de Nueva York",
+				"image": "/image/hd/restaurant-2.jpg",
+				"location": "Manhattan 10324",
+				"email": "manhattan@tgm.com",
+				"phone": "5501039932"
+			}
+		]
+	},
+
+	"contact": {
+		"title": "Contacto",
+		"links": [
+			{
+				"title": "Soporte",
+				"desc": "Contáctanos para cualquier queja o inquietud relacionada con tu experiencia en cualquiera de nuestros restaurantes.",
+				"email": "support@tgm.com",
+				"phone": "5594857384"
+			},
+			{
+				"title": "Eventos",
+				"desc": "Agenda una velada con nuestros excelentes chefs y menú para momentos especiales con familia y amigos.",
+				"email": "events@tgm.com",
+				"phone": "5577482003"
+			},
+			{
+				"title": "Empleos",
+				"desc": "Nuestro equipo está en constante crecimiento. Contáctanos para conocer las vacantes disponibles.",
+				"email": "jobs@tgm.com",
+				"phone": "5563748293"
+			}
+		]
+	}
+
+}

@@ -1,0 +1,205 @@
+---
+import "../styles/main.less";
+
+import type { LayoutLang } from "./layout"
+
+import socialLinks from "../data/social-links.json"
+import FoodCarousel from "../comp/FoodCarousel.astro"
+
+interface Props
+{
+	t: LayoutLang
+}
+
+const { t } = Astro.props;
+
+const isEN = t.lang == "en";
+---
+
+<html lang={t.lang}>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		
+		<link rel="icon" type="image/png" href="favicon.png"/>
+
+		<link 
+			rel="stylesheet" 
+			href="https://fonts.googleapis.com/icon?family=Material+Icons"/>
+		<script src="../scripts/main.ts"></script>
+
+
+		<title>{t.title}</title>
+	</head>
+	<body>
+		<header>
+			<a class="logo" href={`/${t.lang}`}>
+				IR
+			</a>
+			<nav>
+				<div class="nav-links">
+					<a class="link" href="#about">{t.header.nav.about}</a>
+					<a class="link" href="#food">{t.header.nav.food}</a>
+					<a class="link" href="#wine">{t.header.nav.wine}</a>
+					<a class="link" href="#locations">{t.header.nav.locations}</a>
+					<a class="link" href="#contact">{t.header.nav.contact}</a>
+				</div>
+				<div class="nav-options">
+					<div class="drop-down">
+						<div class="drop-down-current">{t.lang.toUpperCase()}</div>
+						<div class="drop-down-menu">
+							<div class="drop-down-menu-item">
+								{isEN ? "EN" : "ES"}
+							</div>
+							<a class="drop-down-menu-item" href={`/${isEN ? 'es' : 'en'}`}>
+								{isEN ? "ES" : "EN"}
+							</a>
+						</div>
+					</div>
+					<button id="darkToggle" class="material-icons">
+						contrast
+					</button>
+				</div>
+			</nav>
+		</header>
+
+		<main>
+			<section id="hero">
+				<div class="bg img">
+					<img src="/image/hd/restaurant-inside.jpg" alt="Restaurant inside">
+				</div>
+				<div class="bg prim"></div>
+				<div class="container">
+					<h1 class="title">{t.hero.title}</h1>
+					<p class="desc">{t.hero.desc}</p>
+				</div>
+			</section>
+
+			<section id="about">
+				<div class="bg dim"></div>
+				<h2 class="section-title">{t.about.title}</h2>
+				<div class="section-content">
+					<article>
+						<p class="half">{t.about.desc}</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="food">
+				<h2 class="section-title">{t.menu.title}</h2>
+				<div class="section-content">
+					<div>
+						<h3 class="article-title">{t.menu.antipasti.title}</h3>
+						<FoodCarousel items={t.menu.antipasti.entries}/>
+					</div>
+
+					<div>
+						<h3 class="article-title">{t.menu.pasta.title}</h3>
+						<FoodCarousel items={t.menu.pasta.entries}/>
+					</div>
+
+					<div>
+						<h3 class="article-title">{t.menu.pizza.title}</h3>
+						<FoodCarousel items={t.menu.pizza.entries}/>
+					</div>
+				</div>
+			</section>
+
+			<section id="wine">
+				<div class="bg dark"></div>
+				<h2 class="section-title">Wine</h2>
+				<div class="section-content">
+					<div>
+						<h3 class="article-title">{t.wine.national.title}</h3>
+						<FoodCarousel items={t.wine.national.entries}/>
+					</div>
+
+					<div>
+						<h3 class="article-title">{t.wine.international.title}</h3>
+						<FoodCarousel items={t.wine.international.entries}/>
+					</div>
+				</div>
+			</section>
+
+			<section id="locations">
+				<div class="bg dim"></div>
+				<h2 class="section-title">{t.locations.title}</h2>
+				<div class="section-content">
+					<div class="list mid">
+						{t.locations.entries.map(restaurant =>
+							<article class="restaurant">
+								<img 
+									class="restaurant-image" 
+									src={restaurant.image} 
+									alt={restaurant.title}
+									draggable={false}
+								/>
+
+								<div class="restaurant-info">
+									<h3 class="restaurant-title">{
+										restaurant.title
+									}</h3>
+
+									<p class="restaurant-location">{restaurant.location}</p>
+								</div>
+
+								<div class="contact-links">
+									<a class="contact-link" href="/">
+										<span class="material-icons">phone</span>
+										<span>{restaurant.phone}</span>
+									</a>
+									<a class="contact-link" href="/">
+										<span class="material-icons">mail</span>
+										<span>{restaurant.email}</span>
+									</a>
+								</div>
+							</article>
+						)}
+					</div>
+				</div>
+			</section>
+			
+		</main>
+
+		<footer>
+			<section id="contact">
+				<h2 class="section-title">{t.contact.title}</h2>
+				<div class="section-content">
+					<div class="list mid">
+						{t.contact.links.map(contact =>
+							<article class="contact-info"> 
+								<div class="contact-info-box">
+									<h3 class="contact-title">{contact.title}</h3>
+									<p class="contact-desc">{contact.desc}</p>
+								</div>
+
+								<div class="contact-links">
+									<a class="contact-link" href="/">
+										<span class="material-icons">phone</span>
+										<span>{contact.phone}</span>
+									</a>
+									<a class="contact-link" href="/">
+										<span class="material-icons">mail</span>
+										<span>{contact.email}</span>
+									</a>
+								</div>
+							</article>
+						)}
+					</div>
+
+					<div class="social-links">
+						{socialLinks.map(link =>
+							<article class="social-link">
+								<img class="icon" src={link.image} alt={link.title}/>
+								<div class="icon-title">{link.title}</div>
+							</article>
+						)}
+					</div>
+				</div>
+			</section>
+		</footer>
+
+		<div class="wa"></div>
+	</body>
+</html>

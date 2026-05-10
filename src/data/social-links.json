@@ -1,0 +1,22 @@
+[
+	{
+		"title": "WhatsApp",
+		"image": "/icon/black/WhatsApp.png"
+	},
+	{
+		"title": "Facebook",
+		"image": "/icon/black/Facebook.png"
+	},
+	{
+		"title": "Instagram",
+		"image": "/icon/black/Instagram.png"
+	},
+	{
+		"title": "TikTok",
+		"image": "/icon/black/TikTok.png"
+	},
+	{
+		"title": "Youtube",
+		"image": "/icon/black/Youtube.png"
+	}
+]

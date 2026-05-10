@@ -1,0 +1,265 @@
+{
+	"title": "Il Ristorante",
+	"lang": "en",
+
+	"header": {
+
+		"nav": {
+			"about": "About Us",
+			"food": "Menu",
+			"wine": "Wine",
+			"locations": "Locations",
+			"contact": "Contact"
+		}
+	},
+
+	"hero": {
+		"title": "Il Ristorante",
+		"desc": "You won't find anything else"
+	},
+
+	"about": {
+		"title": "About Us",
+		"desc": "We make food eating a feast of the senses like nothing ever before. Our great dishes will entice your taste buds with real Italian recipies and fresh ingredients."
+	},
+
+	"menu": {
+		"title": "Menu",
+
+		"antipasti": {
+			"title": "Antipasti",
+
+			"entries": [
+				{
+					"title": "Bruschetta",
+					"tags": [
+						"vegan", "dairy-free", "recommended"
+					],
+					"image": "/image/hd/bruschetta.jpg",
+					"desc": "Toast with tomato on top"
+				},
+				{
+					"title": "Asparagus",
+					"tags": [
+						"vegan", "dairy-free",
+						"new"
+					],
+					"image": "/image/hd/asparagus.jpg",
+					"desc": "Delicious asparagus with olive oil"
+				},
+				{
+					"title": "Carpaccio",
+					"tags": [
+						"recommended"
+					],
+					"image": "/image/hd/carpaccio.jpg",
+					"desc": "Slices of raw meat"
+				},
+				{
+					"title": "Artichoke",
+					"tags": [
+						"vegan", "dairy-free"
+					],
+					"image": "/image/hd/artichoke.jpeg",
+					"desc": "Roasted with garlic sauce on the side"
+				}
+			]
+		},
+		"pasta": {
+			"title": "Pasta",
+
+			"entries": [
+				{
+					"title": "Pesto",
+					"tags": [
+						"vegan", "recommended"
+					],
+					"image": "/image/hd/pasta-pesto.jpeg",
+					"desc": "Basil based sauce"
+				},
+				{
+					"title": "Pomodoro",
+					"tags": [
+						"vegan"
+					],
+					"image": "/image/hd/pasta-pomodoro.jpg",
+					"desc": "Tomato based sauce"
+				},
+				{
+					"title": "Alfredo",
+					"tags": [
+						"new"
+					],
+					"image": "/image/hd/pasta-alfredo.jpeg",
+					"desc": "Cream based sauce with ham"
+				},
+				{
+					"title": "Bolognese",
+					"tags": [
+						"recommended",
+						"new"
+					],
+					"image": "/image/hd/pasta-bolognese.jpg",
+					"desc": "Tomato based sauce with meat"
+				}
+			]
+		},
+		"pizza": {
+			"title": "Pizza",
+
+			"entries": [
+				{
+					"title": "Pepperoni",
+					"tags": [
+						"recommended", "new"
+					],
+					"image": "/image/hd/pizza-pepperoni.jpg",
+					"desc": "Tomato based sauce with mozzarella and pepperoni"
+				},
+				{
+					"title": "Margherita",
+					"tags": [
+						"vegan", "new"
+					],
+					"image": "/image/hd/pizza-margherita.jpg",
+					"desc": "Tomato based sauce with mozzarella"
+				},
+				{
+					"title": "Artichoke",
+					"tags": [
+						"recommended"
+					],
+					"image": "/image/hd/pizza-artichoke.jpg",
+					"desc": "Tomato based sauce with mozzarella and artichoke"
+				},
+				{
+					"title": "Hawaiian",
+					"tags": [
+						"new"
+					],
+					"image": "/image/hd/pizza-hawaian.jpg",
+					"desc": "Tomato based sauce with mozzarella, ham and pineapple"
+				}
+			]
+		}
+	},
+
+	"wine": {
+		"title": "Wine",
+		"national": {
+			"title": "National",
+
+			"entries": [
+				{
+					"title": "Monte Xanic Gran Ricardo",
+					"tags": ["red", "mexico", "premium", "recommended"],
+					"image": "/image/hd/wine-1.jpeg",
+					"desc": "Flagship Mexican blend from Valle de Guadalupe with international acclaim"
+				},
+				{
+					"title": "Casa Madero 3V",
+					"tags": ["red", "mexico"],
+					"image": "/image/hd/wine-2.jpeg",
+					"desc": "Historic Mexican blend from the oldest winery in the Americas"
+				},
+				{
+					"title": "LA Cetto Petite Sirah",
+					"tags": ["red", "mexico"],
+					"image": "/image/hd/wine-3.jpeg",
+					"desc": "Popular Valle de Guadalupe wine with dark fruit and spice notes"
+				},
+				{
+					"title": "Adobe Guadalupe Kerubiel",
+					"tags": ["red", "mexico", "recommended"],
+					"image": "/image/hd/wine-4.jpeg",
+					"desc": "Elegant Bordeaux-style blend produced in limited quantities"
+				}
+			]
+
+		},
+		"international": {
+			"title": "International",
+
+			"entries": [
+				{
+					"title": "Château Margaux",
+					"tags": ["red", "france", "premium", "recommended"],
+					"image": "/image/hd/wine-4.jpeg",
+					"desc": "Iconic Bordeaux wine known for elegance and complexity"
+				},
+				{
+					"title": "Barolo DOCG",
+					"tags": ["red", "italy", "nebbiolo"],
+					"image": "/image/hd/wine-3.jpeg",
+					"desc": "Powerful Italian wine with firm tannins and aging potential"
+				},
+				{
+					"title": "Rioja Reserva",
+					"tags": ["red", "spain"],
+					"image": "/image/hd/wine-2.jpeg",
+					"desc": "Classic Spanish wine aged in oak with balanced fruit and spice"
+				},
+				{
+					"title": "Napa Valley Cabernet Sauvignon",
+					"tags": ["red", "usa", "recommended"],
+					"image": "/image/hd/wine-1.jpeg",
+					"desc": "Full-bodied Cabernet with ripe fruit and rich structure"
+				}
+			]
+
+		}
+	},
+
+	"locations": {
+		"title": "Locations",
+
+		"entries": [
+			{
+				"title": "Mexico City",
+				"image": "/image/hd/restaurant-1.jpg",
+				"location": "Coyoacán 03050",
+				"email": "coyoacan@tgm.com",
+				"phone": "5599362728"
+			},
+			{
+				"title": "London",
+				"image": "/image/hd/restaurant-3.jpg",
+				"location": "Central London 09393",
+				"email": "london@tgm.com",
+				"phone": "5599273800"
+			},
+			{
+				"title": "New York City",
+				"image": "/image/hd/restaurant-2.jpg",
+				"location": "Manhattan 10324",
+				"email": "manhattan@tgm.com",
+				"phone": "5501039932"
+			}
+		]
+	},
+
+	"contact": {
+		"title": "Contact",
+
+		"links": [
+			{
+				"title": "Customer Support",
+				"desc": "Contact us for any complaints or concerns regarding your experience in any of our restaurants.",
+				"email": "support@tgm.com",
+				"phone": "5594857384"
+			},
+			{
+				"title": "Events",
+				"desc": "Schedule an evening with our fantastic cooks and menu for your special moments with family and friends.",
+				"email": "events@tgm.com",
+				"phone": "5577482003"
+			},
+			{
+				"title": "Jobs",
+				"desc": "Our team is always growing, contact us to find out about open positions.",
+				"email": "jobs@tgm.com",
+				"phone": "5563748293"
+			}
+		]
+	}
+}

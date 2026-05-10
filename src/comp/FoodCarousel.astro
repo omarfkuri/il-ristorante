@@ -1,0 +1,41 @@
+---
+interface Props
+{
+	items: {
+		title: string
+		image: string
+		desc: string
+		tags: string[]
+	}[]
+}
+
+const {
+	items
+} = Astro.props;
+
+---
+<div class="food-car">
+	{items.map(item => 
+		<article class="carousel-item food-item">
+
+			<img 
+				class="food-back" 
+				src={item.image} 
+				alt={item.title}
+				draggable={false}
+			/>
+			
+			<div class="food-info">
+				<h4 class="food-title">{item.title}</h4>
+
+				<p class="food-desc">{item.desc}</p>
+
+				<div class="tags">
+					{item.tags.map(tag =>
+						<span class="tag">{tag}</span>
+					)}
+				</div>
+			</div>
+		</article>
+	)}
+</div>
